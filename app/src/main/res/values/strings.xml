@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="tittle_main">Task-er, tu task manager de confianza</string>
+    <string name="subtittle_main">Bienvenido</string>
+    <string name="description_imgmain">Logo</string>
+    <string name="txttasknotify_login">Acepto recibir notificaciones de mis tareas</string>
+    <string name="txtconditions_login">Quiero recibir correos sobre actualizaciones</string>
+    <string name="txt_user">Usuario</string>
+    <string name="txt_pass">Contraseña</string>
+    <string name="btn_acces">Acceder</string>
+    <string name="btn_continue">Continuar</string>
+
+</resources>
