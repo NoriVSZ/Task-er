@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">My Application</string>
+    <string name="app_name">Task-er</string>
     <string name="tittle_main">Task-er, tu task manager de confianza</string>
     <string name="subtittle_main">Bienvenido</string>
     <string name="description_imgmain">Logo</string>
@@ -9,5 +9,6 @@
     <string name="txt_pass">Contraseña</string>
     <string name="btn_acces">Acceder</string>
     <string name="btn_continue">Continuar</string>
+    <string name="btnDelete">Eliminar</string>
 
 </resources>
